@@ -1,0 +1,43 @@
+body{
+    margin: 0px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15vh;
+    background-color: #0f172a;
+}
+h1{
+    font-size: 54px;
+    color: aliceblue;
+    font-style: italic;
+}
+
+.container{
+    display: flex;
+    height: 75vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.grids{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.row div{
+    height: 35px;
+    width: 35px;
+    border: 2px solid #0f172a;
+}
+
+#clr{
+    font-size: 30px;
+    background-color: #0f172a;
+    color: aliceblue;
+    padding: 5px 15px;
+}
